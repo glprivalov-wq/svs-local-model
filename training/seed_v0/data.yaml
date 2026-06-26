@@ -1,0 +1,5 @@
+path: /mnt/data/svs_model_build/dataset
+train: images/train
+val: images/val
+names:
+  0: product_label

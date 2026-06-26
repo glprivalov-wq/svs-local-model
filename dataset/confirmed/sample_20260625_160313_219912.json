@@ -1,0 +1,160 @@
+{
+  "image": "sample_20260625_160313_219912.jpg",
+  "saved_at": "2026-06-25T16:03:13.242588",
+  "source_snapshot": "C:\\svs_v1_ffmpeg_only77\\scans\\snapshots\\scan_20260625_160250_516885.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 771,
+      "y": 573,
+      "w": 408,
+      "h": 312,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": "KERA Ti 5-DISC"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [
+      {
+        "object_id": 1,
+        "rect": {
+          "x": 801,
+          "y": 609,
+          "w": 340,
+          "h": 129,
+          "confidence": 0.650872233738213,
+          "source": "local_model_v0"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": null,
+          "lot": "2511-00387",
+          "sn": null,
+          "date": null,
+          "name": null,
+          "notice": "CHECK MANUALLY: missing REF"
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "object:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": true,
+          "text": "",
+          "lines": [],
+          "attempts": [
+            {
+              "source": "object",
+              "rotation": 0,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 90,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 180,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 270,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            }
+          ],
+          "early_stop": false,
+          "error": ""
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "C:\\svs_v1_ffmpeg_only77\\scans\\object_crops\\crop_20260625_160252_485237_2.jpg",
+        "source": "local_model",
+        "model_confidence": 0.650872233738213
+      }
+    ],
+    "physical_objects": [
+      {
+        "x": 644,
+        "y": 395,
+        "w": 695,
+        "h": 685,
+        "area": 398971
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 672,
+        "y": 388,
+        "w": 576,
+        "h": 302,
+        "confidence": 0.9191106516083632,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 801,
+        "y": 609,
+        "w": 340,
+        "h": 129,
+        "confidence": 0.650872233738213,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 336,
+        "y": 388,
+        "w": 576,
+        "h": 302,
+        "confidence": 0.6407459178374463,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 835,
+        "y": 333,
+        "w": 806,
+        "h": 410,
+        "confidence": 0.4975220726397198,
+        "source": "local_model_v0"
+      }
+    ],
+    "summary": {
+      "objects_total": 1,
+      "known_green": 0,
+      "unknown_yellow": 1,
+      "unreadable_red": 0,
+      "physical_regions": 1,
+      "label_candidates": 4,
+      "label_not_visible": 0
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": true,
+      "recognition_mode": "local ML label detector v0 + local OCR/code reader",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\svs_v1_ffmpeg_only77\\models\\product_label_region_v0.joblib"
+    }
+  },
+  "model_version": "manual-cleaned-v1",
+  "operator_confirmed": true,
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_160313_219912.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_160313_219912.txt"
+}

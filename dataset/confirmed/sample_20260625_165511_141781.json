@@ -1,0 +1,191 @@
+{
+  "image": "sample_20260625_165511_141781.jpg",
+  "saved_at": "2026-06-25T16:55:11.165968",
+  "source_snapshot": "C:\\new\\scans\\snapshots\\scan_20260625_165411_791084.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 353,
+      "y": 650,
+      "w": 435,
+      "h": 377,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": ""
+      }
+    },
+    {
+      "id": 2,
+      "class": "product_data_region",
+      "x": 1208,
+      "y": 538,
+      "w": 446,
+      "h": 317,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-0387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": "Kera Ti5_Disc"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [
+      {
+        "object_id": 1,
+        "rect": {
+          "x": 353,
+          "y": 650,
+          "w": 435,
+          "h": 377,
+          "confidence": 0.99,
+          "source": "local_code_decoder"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": "T10045208",
+          "lot": "2511-00387",
+          "sn": null,
+          "date": "2040-11-10",
+          "name": null,
+          "notice": ""
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "full_frame:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": false,
+          "text": "",
+          "lines": [],
+          "attempts": [],
+          "error": "not required; product code decoded"
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "",
+        "source": "local_code_decoder",
+        "model_confidence": 0.99
+      }
+    ],
+    "physical_objects": [
+      {
+        "x": 192,
+        "y": 440,
+        "w": 506,
+        "h": 107,
+        "area": 23133
+      },
+      {
+        "x": 1193,
+        "y": 399,
+        "w": 478,
+        "h": 107,
+        "area": 22752
+      },
+      {
+        "x": 1286,
+        "y": 679,
+        "w": 337,
+        "h": 146,
+        "area": 18087
+      },
+      {
+        "x": 276,
+        "y": 722,
+        "w": 345,
+        "h": 150,
+        "area": 17367
+      },
+      {
+        "x": 1312,
+        "y": 584,
+        "w": 255,
+        "h": 102,
+        "area": 10791
+      },
+      {
+        "x": 303,
+        "y": 623,
+        "w": 259,
+        "h": 101,
+        "area": 9337
+      },
+      {
+        "x": 1194,
+        "y": 868,
+        "w": 280,
+        "h": 78,
+        "area": 9299
+      },
+      {
+        "x": 186,
+        "y": 912,
+        "w": 273,
+        "h": 70,
+        "area": 8774
+      },
+      {
+        "x": 457,
+        "y": 912,
+        "w": 190,
+        "h": 74,
+        "area": 7387
+      },
+      {
+        "x": 1471,
+        "y": 860,
+        "w": 182,
+        "h": 75,
+        "area": 6824
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 1180,
+        "y": 471,
+        "w": 345,
+        "h": 259,
+        "confidence": 0.4246809152138252,
+        "source": "local_model",
+        "inference_rotation": 90
+      }
+    ],
+    "summary": {
+      "objects_total": 1,
+      "known_green": 0,
+      "unknown_yellow": 1,
+      "unreadable_red": 0,
+      "physical_regions": 10,
+      "label_candidates": 1,
+      "label_not_visible": 9
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": false,
+      "recognition_mode": "local product-code decoder + ML product-data detector v1 + local OCR",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\new\\models\\product_data_region_v1.joblib",
+      "confirmed_training_images": 7
+    }
+  },
+  "model_version": "v0.5-multi-region-training",
+  "operator_confirmed": true,
+  "annotation_hash": "f0dddccd481aaef9d7c8142ccaea0e93b51cc0f690bd6885bbb186df110ab552",
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_165511_141781.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_165511_141781.txt"
+}

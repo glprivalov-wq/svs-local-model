@@ -1,0 +1,94 @@
+{
+  "image": "sample_20260625_155643_573168.jpg",
+  "saved_at": "2026-06-25T15:56:43.596773",
+  "source_snapshot": "C:\\svs_v1_ffmpeg_only77\\scans\\snapshots\\scan_20260625_155508_858268.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 705,
+      "y": 602,
+      "w": 526,
+      "h": 337,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": "KERA Ti 5-DISC"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [],
+    "physical_objects": [
+      {
+        "x": 607,
+        "y": 403,
+        "w": 710,
+        "h": 677,
+        "area": 397024
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 672,
+        "y": 388,
+        "w": 576,
+        "h": 302,
+        "confidence": 0.9331949996927111,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 336,
+        "y": 388,
+        "w": 576,
+        "h": 302,
+        "confidence": 0.6695848249620675,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 844,
+        "y": 626,
+        "w": 259,
+        "h": 144,
+        "confidence": 0.6102128930788725,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 835,
+        "y": 333,
+        "w": 806,
+        "h": 410,
+        "confidence": 0.4988322515969576,
+        "source": "local_model_v0"
+      }
+    ],
+    "summary": {
+      "objects_total": 0,
+      "known_green": 0,
+      "unknown_yellow": 0,
+      "unreadable_red": 0,
+      "physical_regions": 1,
+      "label_candidates": 4,
+      "label_not_visible": 1
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": true,
+      "recognition_mode": "local ML label detector v0 + local OCR/code reader",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\svs_v1_ffmpeg_only77\\models\\product_label_region_v0.joblib"
+    }
+  },
+  "model_version": "manual-cleaned-v1",
+  "operator_confirmed": true,
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_155643_573168.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_155643_573168.txt"
+}

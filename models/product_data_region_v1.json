@@ -1,0 +1,6 @@
+{
+  "version": "v1-user-confirmed",
+  "unique_training_images": 7,
+  "model": "ExtraTrees local detector",
+  "note": "Trained from manually confirmed camera frames."
+}

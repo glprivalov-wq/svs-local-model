@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+python-multipart
+zxing-cpp
+paddleocr
+paddlepaddle
+scikit-learn
+joblib

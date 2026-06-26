@@ -1,0 +1,112 @@
+{
+  "image": "sample_20260625_172409_136095.jpg",
+  "saved_at": "2026-06-25T17:24:09.159212",
+  "source_snapshot": "C:\\new\\scans\\snapshots\\scan_20260625_172332_658097.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 943,
+      "y": 507,
+      "w": 567,
+      "h": 235,
+      "fields": {
+        "ref": "GC00310",
+        "lot": "L2509227",
+        "sn": "S250902403",
+        "date": "2025-09-30",
+        "name": "G-CAM"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [],
+    "physical_objects": [
+      {
+        "x": 1012,
+        "y": 463,
+        "w": 394,
+        "h": 296,
+        "area": 35976
+      },
+      {
+        "x": 1233,
+        "y": 653,
+        "w": 271,
+        "h": 97,
+        "area": 10599
+      },
+      {
+        "x": 942,
+        "y": 541,
+        "w": 154,
+        "h": 132,
+        "area": 7093
+      },
+      {
+        "x": 735,
+        "y": 460,
+        "w": 58,
+        "h": 364,
+        "area": 5250
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 992,
+        "y": 552,
+        "w": 268,
+        "h": 194,
+        "confidence": 0.549,
+        "source": "local_model",
+        "inference_rotation": 270
+      },
+      {
+        "x": 1182,
+        "y": 468,
+        "w": 345,
+        "h": 259,
+        "confidence": 0.5243243243243244,
+        "source": "local_model",
+        "inference_rotation": 270
+      },
+      {
+        "x": 1136,
+        "y": 579,
+        "w": 237,
+        "h": 108,
+        "confidence": 0.42400000000000004,
+        "source": "local_model",
+        "inference_rotation": 180
+      }
+    ],
+    "summary": {
+      "objects_total": 0,
+      "known_green": 0,
+      "unknown_yellow": 0,
+      "unreadable_red": 0,
+      "physical_regions": 4,
+      "label_candidates": 3,
+      "label_not_visible": 4
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": false,
+      "recognition_mode": "local product-code decoder + ML product-data detector v1 + local OCR",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\new\\models\\product_data_region_v11.joblib",
+      "confirmed_training_images": 20
+    }
+  },
+  "model_version": "v11",
+  "operator_confirmed": true,
+  "annotation_hash": "a36a5180b4c4800cba2b3f271847a8d24fb8dfa00c8df68669605f94685b163d",
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_172409_136095.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_172409_136095.txt"
+}

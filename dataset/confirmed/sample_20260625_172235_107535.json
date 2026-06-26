@@ -1,0 +1,103 @@
+{
+  "image": "sample_20260625_172235_107535.jpg",
+  "saved_at": "2026-06-25T17:22:35.130153",
+  "source_snapshot": "C:\\new\\scans\\snapshots\\scan_20260625_172135_128441.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 956,
+      "y": 850,
+      "w": 530,
+      "h": 219,
+      "fields": {
+        "ref": "GC00310",
+        "lot": "L2509227",
+        "sn": "S250902403",
+        "date": "2025-09-30",
+        "name": "G-CAM"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [],
+    "physical_objects": [
+      {
+        "x": 1018,
+        "y": 804,
+        "w": 400,
+        "h": 276,
+        "area": 35659
+      },
+      {
+        "x": 1239,
+        "y": 994,
+        "w": 268,
+        "h": 86,
+        "area": 10659
+      },
+      {
+        "x": 950,
+        "y": 881,
+        "w": 147,
+        "h": 131,
+        "area": 6830
+      },
+      {
+        "x": 745,
+        "y": 769,
+        "w": 59,
+        "h": 311,
+        "area": 4885
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 992,
+        "y": 772,
+        "w": 268,
+        "h": 194,
+        "confidence": 0.5,
+        "source": "local_model",
+        "inference_rotation": 270
+      },
+      {
+        "x": 884,
+        "y": 821,
+        "w": 595,
+        "h": 259,
+        "confidence": 0.4746954869915491,
+        "source": "local_model",
+        "inference_rotation": 180
+      }
+    ],
+    "summary": {
+      "objects_total": 0,
+      "known_green": 0,
+      "unknown_yellow": 0,
+      "unreadable_red": 0,
+      "physical_regions": 4,
+      "label_candidates": 2,
+      "label_not_visible": 4
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": false,
+      "recognition_mode": "local product-code decoder + ML product-data detector v1 + local OCR",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\new\\models\\product_data_region_v10.joblib",
+      "confirmed_training_images": 18
+    }
+  },
+  "model_version": "v10",
+  "operator_confirmed": true,
+  "annotation_hash": "44ded59ac9247d67b08e5668b153fdd51144b54d9498a7a980595f2782b99daf",
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_172235_107535.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_172235_107535.txt"
+}

@@ -1,0 +1,13 @@
+{
+  "version": "v10-local-button-training",
+  "created_at": "2026-06-25T17:20:55",
+  "unique_training_images": 14,
+  "duplicates_skipped": 4,
+  "positive_images": 14,
+  "negative_images": 0,
+  "positive_boxes": 23,
+  "generated_training_rows": 1235,
+  "feature_count": 17,
+  "model": "ExtraTrees local product-data-region detector",
+  "warning": "Small datasets can recognize the first known product but are not production-ready. Continue collecting varied positive and negative samples."
+}

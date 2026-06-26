@@ -1,0 +1,7 @@
+{
+  "version": "v0-chat-seed",
+  "feature_count": 17,
+  "training_images": 15,
+  "model": "ExtraTrees candidate ranker",
+  "note": "Seed model trained from chat screenshots; collect original snapshots for v1."
+}

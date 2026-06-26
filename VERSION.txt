@@ -1,0 +1,1 @@
+SVS LOCAL MODEL v0.5 — Multi-region training, visible frames, 4-way rotation

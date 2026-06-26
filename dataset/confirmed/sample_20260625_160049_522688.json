@@ -1,0 +1,265 @@
+{
+  "image": "sample_20260625_160049_522688.jpg",
+  "saved_at": "2026-06-25T16:00:49.546407",
+  "source_snapshot": "C:\\svs_v1_ffmpeg_only77\\scans\\snapshots\\scan_20260625_155912_389142.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 924,
+      "y": 590,
+      "w": 259,
+      "h": 348,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": "KERA Ti 5-DISC"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [
+      {
+        "object_id": 1,
+        "rect": {
+          "x": 924,
+          "y": 590,
+          "w": 259,
+          "h": 348,
+          "confidence": 0.6585146520146521,
+          "source": "local_model_v0"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": null,
+          "lot": "2511-00387",
+          "sn": null,
+          "date": null,
+          "name": null,
+          "notice": "CHECK MANUALLY: missing REF"
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "object:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": true,
+          "text": "",
+          "lines": [],
+          "attempts": [
+            {
+              "source": "object",
+              "rotation": 0,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 90,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 180,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 270,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 0,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 90,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 180,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 270,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            }
+          ],
+          "early_stop": false,
+          "error": ""
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "C:\\svs_v1_ffmpeg_only77\\scans\\object_crops\\crop_20260625_155914_209382_2.jpg",
+        "source": "local_model",
+        "model_confidence": 0.6585146520146521
+      },
+      {
+        "object_id": 2,
+        "rect": {
+          "x": 556,
+          "y": 333,
+          "w": 806,
+          "h": 410,
+          "confidence": 0.6087081197081197,
+          "source": "local_model_v0"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": null,
+          "lot": "2511-00387",
+          "sn": null,
+          "date": null,
+          "name": null,
+          "notice": "CHECK MANUALLY: missing REF"
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "center:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": true,
+          "text": "",
+          "lines": [],
+          "attempts": [
+            {
+              "source": "object",
+              "rotation": 0,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 90,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 180,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "object",
+              "rotation": 270,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 0,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 90,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 180,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            },
+            {
+              "source": "center",
+              "rotation": 270,
+              "lines": 0,
+              "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+            }
+          ],
+          "early_stop": false,
+          "error": ""
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "C:\\svs_v1_ffmpeg_only77\\scans\\object_crops\\crop_20260625_155914_357631_3.jpg",
+        "source": "local_model",
+        "model_confidence": 0.6087081197081197
+      }
+    ],
+    "physical_objects": [
+      {
+        "x": 700,
+        "y": 432,
+        "w": 691,
+        "h": 648,
+        "area": 377459
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 768,
+        "y": 432,
+        "w": 384,
+        "h": 216,
+        "confidence": 0.8445220729399281,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 924,
+        "y": 590,
+        "w": 259,
+        "h": 348,
+        "confidence": 0.6585146520146521,
+        "source": "local_model_v0"
+      },
+      {
+        "x": 556,
+        "y": 333,
+        "w": 806,
+        "h": 410,
+        "confidence": 0.6087081197081197,
+        "source": "local_model_v0"
+      }
+    ],
+    "summary": {
+      "objects_total": 2,
+      "known_green": 0,
+      "unknown_yellow": 2,
+      "unreadable_red": 0,
+      "physical_regions": 1,
+      "label_candidates": 3,
+      "label_not_visible": 0
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": true,
+      "recognition_mode": "local ML label detector v0 + local OCR/code reader",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\svs_v1_ffmpeg_only77\\models\\product_label_region_v0.joblib"
+    }
+  },
+  "model_version": "manual-cleaned-v1",
+  "operator_confirmed": true,
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_160049_522688.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_160049_522688.txt"
+}

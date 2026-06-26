@@ -1,0 +1,330 @@
+{
+  "image": "sample_20260625_170933_236978.jpg",
+  "saved_at": "2026-06-25T17:09:33.262947",
+  "source_snapshot": "C:\\new\\scans\\snapshots\\scan_20260625_170804_288644.jpg",
+  "image_width": 1920,
+  "image_height": 1080,
+  "annotation_type": "manual_product_data_region",
+  "regions": [
+    {
+      "id": 1,
+      "class": "product_data_region",
+      "x": 445,
+      "y": 402,
+      "w": 442,
+      "h": 390,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": ""
+      }
+    },
+    {
+      "id": 2,
+      "class": "product_data_region",
+      "x": 116,
+      "y": 589,
+      "w": 427,
+      "h": 383,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": ""
+      }
+    },
+    {
+      "id": 3,
+      "class": "product_data_region",
+      "x": 1225,
+      "y": 489,
+      "w": 446,
+      "h": 307,
+      "fields": {
+        "ref": "T10045208",
+        "lot": "2511-00387",
+        "sn": "",
+        "date": "2040-11-10",
+        "name": "Kera Ti5_Disc"
+      }
+    }
+  ],
+  "no_product_region": false,
+  "scan_before_correction": {
+    "objects": [
+      {
+        "object_id": 1,
+        "rect": {
+          "x": 445,
+          "y": 402,
+          "w": 442,
+          "h": 390,
+          "confidence": 0.99,
+          "source": "local_code_decoder"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": "T10045208",
+          "lot": "2511-00387",
+          "sn": null,
+          "date": "2040-11-10",
+          "name": null,
+          "notice": ""
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "full_frame:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": false,
+          "text": "",
+          "lines": [],
+          "attempts": [],
+          "error": "not required; product code decoded"
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "",
+        "source": "local_code_decoder",
+        "model_confidence": 0.99
+      },
+      {
+        "object_id": 2,
+        "rect": {
+          "x": 116,
+          "y": 589,
+          "w": 427,
+          "h": 383,
+          "confidence": 0.99,
+          "source": "local_code_decoder"
+        },
+        "status": "yellow",
+        "fields": {
+          "ref": "T10045208",
+          "lot": "2511-00387",
+          "sn": null,
+          "date": "2040-11-10",
+          "name": null,
+          "notice": ""
+        },
+        "codes": [
+          {
+            "value": "+EDWAT100452081/$2511-00387/14D20401110P",
+            "type": "Data Matrix",
+            "method": "full_frame:270:upscaled"
+          }
+        ],
+        "ocr": {
+          "ok": false,
+          "text": "",
+          "lines": [],
+          "attempts": [],
+          "error": "not required; product code decoded"
+        },
+        "label_regions": [],
+        "db_item": null,
+        "crop_path": "",
+        "source": "local_code_decoder",
+        "model_confidence": 0.99
+      }
+    ],
+    "physical_objects": [
+      {
+        "x": 522,
+        "y": 790,
+        "w": 523,
+        "h": 113,
+        "area": 24632
+      },
+      {
+        "x": 1198,
+        "y": 347,
+        "w": 479,
+        "h": 110,
+        "area": 22521
+      },
+      {
+        "x": 0,
+        "y": 388,
+        "w": 429,
+        "h": 116,
+        "area": 21677
+      },
+      {
+        "x": 1299,
+        "y": 621,
+        "w": 336,
+        "h": 147,
+        "area": 18129
+      },
+      {
+        "x": 47,
+        "y": 664,
+        "w": 330,
+        "h": 148,
+        "area": 16607
+      },
+      {
+        "x": 1323,
+        "y": 529,
+        "w": 255,
+        "h": 104,
+        "area": 10733
+      },
+      {
+        "x": 651,
+        "y": 614,
+        "w": 266,
+        "h": 105,
+        "area": 9890
+      },
+      {
+        "x": 761,
+        "y": 490,
+        "w": 181,
+        "h": 118,
+        "area": 9672
+      },
+      {
+        "x": 749,
+        "y": 349,
+        "w": 286,
+        "h": 78,
+        "area": 9312
+      },
+      {
+        "x": 1212,
+        "y": 813,
+        "w": 279,
+        "h": 83,
+        "area": 9305
+      },
+      {
+        "x": 71,
+        "y": 570,
+        "w": 248,
+        "h": 103,
+        "area": 9304
+      },
+      {
+        "x": 589,
+        "y": 475,
+        "w": 145,
+        "h": 151,
+        "area": 7719
+      },
+      {
+        "x": 558,
+        "y": 360,
+        "w": 193,
+        "h": 77,
+        "area": 7421
+      },
+      {
+        "x": 0,
+        "y": 858,
+        "w": 228,
+        "h": 72,
+        "area": 7322
+      },
+      {
+        "x": 226,
+        "y": 851,
+        "w": 185,
+        "h": 75,
+        "area": 7123
+      },
+      {
+        "x": 1487,
+        "y": 800,
+        "w": 183,
+        "h": 79,
+        "area": 7030
+      },
+      {
+        "x": 454,
+        "y": 325,
+        "w": 58,
+        "h": 427,
+        "area": 4546
+      }
+    ],
+    "label_candidates": [
+      {
+        "x": 1180,
+        "y": 589,
+        "w": 345,
+        "h": 259,
+        "confidence": 0.47476495647706657,
+        "source": "local_model",
+        "inference_rotation": 90
+      },
+      {
+        "x": 1182,
+        "y": 468,
+        "w": 345,
+        "h": 259,
+        "confidence": 0.4747531900852005,
+        "source": "local_model",
+        "inference_rotation": 270
+      },
+      {
+        "x": 1,
+        "y": 389,
+        "w": 249,
+        "h": 108,
+        "confidence": 0.45,
+        "source": "local_model",
+        "inference_rotation": 180
+      },
+      {
+        "x": 1254,
+        "y": 666,
+        "w": 460,
+        "h": 194,
+        "confidence": 0.4499274879855827,
+        "source": "local_model",
+        "inference_rotation": 180
+      },
+      {
+        "x": 1182,
+        "y": 703,
+        "w": 345,
+        "h": 259,
+        "confidence": 0.4239857158757829,
+        "source": "local_model",
+        "inference_rotation": 270
+      }
+    ],
+    "summary": {
+      "objects_total": 2,
+      "known_green": 0,
+      "unknown_yellow": 2,
+      "unreadable_red": 0,
+      "physical_regions": 17,
+      "label_candidates": 5,
+      "label_not_visible": 15
+    },
+    "debug": {
+      "paddle_available": true,
+      "paddle_loaded": true,
+      "background_loaded": false,
+      "recognition_mode": "local product-code decoder + ML product-data detector v1 + local OCR",
+      "local_model_loaded": true,
+      "local_model_error": "",
+      "local_model_path": "C:\\new\\models\\product_data_region_v4.joblib",
+      "confirmed_training_images": 11
+    }
+  },
+  "model_version": "v4",
+  "operator_confirmed": true,
+  "annotation_hash": "f4bccf5acd81d68f15781b94e1e4562daf4174e67dd922552f7ef70d0d0bf3a8",
+  "yolo_image": "dataset\\yolo\\images\\sample_20260625_170933_236978.jpg",
+  "yolo_label": "dataset\\yolo\\labels\\sample_20260625_170933_236978.txt"
+}

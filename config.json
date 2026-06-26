@@ -1,0 +1,79 @@
+{
+  "camera": {
+    "engine": "ffmpeg_only",
+    "device_name": "HD USB Camera",
+    "ffmpeg_path": "tools/ffmpeg/bin/ffmpeg.exe",
+    "input_codec": "mjpeg",
+    "video_size": "1920x1080",
+    "framerate": "30",
+    "preview_width": 1280,
+    "jpeg_quality": 94,
+    "rotate_degrees": 0,
+    "snapshot_quality": 2
+  },
+  "vision": {
+    "object_min_area": 4500,
+    "object_max_area_ratio": 0.8,
+    "object_expand_px": 10,
+    "background_diff_threshold": 26,
+    "morph_kernel": 9,
+    "ocr_upscale": 3,
+    "max_objects": 40,
+    "label_detection_enabled": true,
+    "label_min_area_ratio": 0.02,
+    "label_max_area_ratio": 0.88,
+    "label_expand_px": 10,
+    "max_labels_per_object": 8,
+    "ocr_rotations": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "ocr_min_confidence": 0.35,
+    "required_fields": [
+      "ref",
+      "lot"
+    ]
+  },
+  "features": {
+    "paddleocr_enabled": true,
+    "barcode_enabled": true,
+    "background_subtraction_enabled": true
+  },
+  "business_central": {
+    "enabled": false,
+    "tenant_id": "",
+    "environment": "Production",
+    "company_id": "",
+    "client_id": "",
+    "client_secret": ""
+  },
+  "ups": {
+    "enabled": false,
+    "environment": "sandbox",
+    "account_number": "",
+    "client_id": "",
+    "client_secret": "",
+    "shipper_number": ""
+  },
+  "scale": {
+    "enabled": false,
+    "type": "serial",
+    "port": "COM3",
+    "unit": "lb",
+    "tolerance_percent": 5.0
+  },
+  "printers": {
+    "enabled": false,
+    "label_printer": "",
+    "packing_slip_printer": ""
+  },
+  "local_model": {
+    "enabled": true,
+    "path": "models/product_data_region_v13.joblib",
+    "confidence_threshold": 0.42,
+    "max_labels": 20,
+    "version": "v13"
+  }
+}
